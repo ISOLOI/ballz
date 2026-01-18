@@ -1,0 +1,230 @@
+ :root {
+     --baby-blue: #A2D2FF;
+     --diner-red: #D90429;
+     --cream: #FDFFFC;
+     --dark-gray: #2B2D42;
+ }
+
+ *,
+ *::before,
+ *::after {
+     box-sizing: inherit;
+     padding: 0;
+     margin: 0;
+
+    }
+
+
+ html,
+ body {
+     font-family: 'Quicksand', sans-serif;
+     background-color: var(--cream);
+     color: var(--dark-gray);
+
+     font-size: 12px;
+     width: 100%;
+     height: 100vh;
+ }
+
+ .container {
+
+
+ }
+
+ header {
+      /* width: 100%; */
+     /* margin:0.5rem; */
+     /* padding: 1rem; */
+     background-color: var(--baby-blue);
+     text-align: center;
+     /* border-bottom: 8px white; */
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+ }
+
+ header {
+     font-family: 'Bungee', cursive;
+     font-size: 3rem;
+     /* margin: 0; */
+     color: white;
+     text-shadow: 3px 3px var(--diner-red);
+ }
+
+ header .slogan {
+     font-family: 'Pacifico', cursive;
+     font-size: 2rem;
+     color: var(--dark-gray);
+     margin: 0.5rem;
+     padding: 0.5rem;
+ }
+
+/* steps to order */
+
+.steps {
+    /* margin: 2rem 0; */
+    text-align: center;
+}
+.steps h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.steps h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.steps p {
+    font-size: 1.5rem;
+    /* margin: 0.5rem 0; */
+    padding: 0.5rem;
+}
+.step-number {
+    font-size: 2rem;
+    font-weight: bold;
+    text-decoration: underline;
+    color: var(--diner-red);
+}
+
+.pickup-grid {
+    display: flex;
+    justify-content: center;
+    margin: 0.5rem;
+    gap: 2rem;
+
+    padding: 0.5rem;
+}
+
+.pickup-grid input {
+        border: none;
+    border-radius: 5%;
+    margin: 0.5rem;
+    padding: 0.5rem;
+    font-size: larger;
+    text-align: center;
+}
+
+.step textarea {
+    width: 60%;
+    height: 100px;
+    border-radius: 10px;
+    border: 2px solid var(--baby-blue);
+    padding: 0.5rem;
+    font-size: 1rem;
+    resize: vertical;
+}
+.step textarea::placeholder {
+    font-family: 'Quicksand', sans-serif;
+    color: #888;
+    font-size: 1.5rem;
+.step .address-highlight {
+    font-weight: bold;
+    color: var(--diner-red);
+}
+ /* PICKUP SECTION STYLE */
+ .cards {
+     width: 100%;
+     height: auto;
+      display: flex;
+     flex-direction: row;
+     flex-wrap: wrap;
+      align-items: center;
+     justify-content: center;
+     gap: 2rem;
+      /* margin: 2rem 0; */
+      /* font-size: 1rem; */
+ }
+
+ .card {
+    max-width: 32%;
+    height: auto;
+     background: white;
+     border: 3px solid var(--baby-blue);
+     border-radius: 15px;
+     overflow: hidden;
+     text-align: center;
+     flex-shrink: 1 1 300px;
+     /* margin: 0.5rem; */
+
+ }
+ .item {
+     width: 100%;
+     max-height: auto;
+     border: none;
+     border-radius: 5%;
+
+ }
+ h2 {
+     font-size: 2rem;
+     /* margin: 1rem 0 0.5rem 0; */
+ }
+.card p {
+  font-size: 1.5rem;
+}
+
+
+ .price {
+font-size: 2.4rem;
+     font-weight: bold;
+     display: block;
+     margin: 1rem;
+ }
+
+ input[type="submit"] {
+   background-color: var(--diner-red);
+   color: white;
+   margin: 0 auto;
+   border: none;
+   padding: 1rem 2rem;
+   border-radius: 10px;
+   cursor: pointer;
+   font-size: 2rem;
+   font-weight: bold;
+   display: block;
+   text-align: center;
+  }
+  .pay-options {
+    width: 250px;
+    margin-top: 1rem;
+  }
+ .card section img {
+  width: 50px;
+    font-size: 0.75rem;
+    margin-top: 5px;
+  }
+ /* Confirmation Message */
+ /* #confirmation-overlay {
+     display: none;
+     position: fixed;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     background: rgba(162, 210, 255, 0.95);
+     z-index: 1000;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     text-align: center;
+     font-family: 'Bungee';
+ } */
+
+ /* .success-btn {
+     background: var(--diner-red);
+     color: white;
+     border: none;
+     padding: 1rem 2rem;
+     border-radius: 10px;
+     cursor: pointer;
+     margin-top: 20px;
+ } */
+
+ @media (max-width: 768px) {
+  header, .slogan {
+    font-size:1.8rem;
+  }
+  .cards {
+    padding: 1rem;
+  }
+     .card {
+
+         max-width: 90%;
+     }
+ }

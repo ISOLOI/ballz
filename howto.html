@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Order Pepperoni Balls - Curbside Pickup</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background-color: #f9f5f0;
+      color: #333;
+      margin: 0;
+      padding: 20px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #c8102e, #e63946);
+      color: white;
+      padding: 60px 30px 40px;
+      text-align: center;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 2.6rem;
+      font-weight: 800;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+
+    .header p {
+      font-size: 1.2rem;
+      margin: 12px 0 0;
+      opacity: 0.95;
+    }
+
+    .steps {
+      padding: 40px 30px;
+    }
+
+    .step {
+      display: flex;
+      margin-bottom: 40px;
+      gap: 24px;
+      align-items: flex-start;
+    }
+
+    .step-number {
+      flex: 0 0 60px;
+      height: 60px;
+      background: #c8102e;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(200,16,46,0.25);
+    }
+
+    .step-content h3 {
+      margin: 0 0 8px;
+      color: #c8102e;
+      font-size: 1.5rem;
+    }
+
+    .images {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .images img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      flex: 1 1 220px;
+      object-fit: cover;
+    }
+
+    .address-highlight {
+      background: #fff3e6;
+      padding: 16px;
+      border-radius: 12px;
+      border-left: 5px solid #e63946;
+      margin: 20px 0;
+      font-weight: bold;
+    }
+
+    @media (max-width: 600px) {
+      .step { flex-direction: column; gap: 16px; }
+      .step-number { margin: 0 auto; }
+      .header h1 { font-size: 2.1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <h1>How to Order Pepperoni Balls</h1>
+    <p>Hot, cheesy, & ready for curbside pickup in minutes!</p>
+  </div>
+
+  <div class="steps">
+    <div class="step">
+      <div class="step-number">1</div>
+      <div class="step-content">
+        <h3>Select Your Pickup Time</h3>
+        <p>Use the time selector tool to pick a convenient slot — we prep fresh!</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">2</div>
+      <div class="step-content">
+        <h3>Choose Your Pepperoni Balls</h3>
+        <p>Pick your favorite style and how many you want. Go big — they're addictive!</p>
+        <div class="images">
+          <img src="https://thumbs.dreamstime.com/b/cheesy-pepperoni-rolls-dipping-delicious-tomato-sauce-close-up-shot-golden-baked-filled-melted-cheese-one-roll-394319264.jpg" alt="Cheesy pepperoni balls with cheese pull">
+          <img src="https://www.mightymrs.com/wp-content/uploads/pepperoni-balls-horiz.jpg" alt="Golden baked pepperoni balls">
+          <img src="https://static.vecteezy.com/system/resources/previews/068/167/094/non_2x/delicious-baked-cheese-pull-with-fresh-herbs-close-up-free-photo.jpg" alt="Extreme cheesy pull pepperoni balls">
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">3</div>
+      <div class="step-content">
+        <h3>Enter Your Vehicle Info</h3>
+        <p>Type your make & model (e.g., "Tesla Model Y" or "Honda Civic") so we can spot you fast.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">4</div>
+      <div class="step-content">
+        <h3>Checkout & Get Confirmed</h3>
+        <p>Review, pay, and you'll get your order number + exact pickup time.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">5</div>
+      <div class="step-content">
+        <h3>Arrive & Enjoy!</h3>
+        <p>Head to our parking lot at the selected time. Stay in your car — we'll bring the hot goodness right to you.</p>
+        <div class="address-highlight">
+          📍 11901 Hobby Horse Ct, Austin, TX
+        </div>
+        <div class="images">
+          <img src="https://www.touchbistro.com/wp-content/uploads/2021/02/restaurant-curbside-pickup-thumbnail.jpg" alt="Curbside pickup restaurant scene">
+          <img src="https://media.istockphoto.com/id/1704431756/photo/hand-man-in-car-receiving-coffee-in-drive-thru-fast-food-restaurant-staff-serving-takeaway.jpg?s=612x612&w=0&k=20&c=MQS1_aocOSjhxida945MQJluMsZxzII0klqJO5SpQmE=" alt="Staff delivering food to car window">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
+
+
+<!--
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ballz2TheWall | It's like pizza, just better</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Pacifico&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="final.css">
+    </head>
+<body>
+<!--
+    <div id="confirmation-overlay">
+        <h1 style="text-shadow: none; color: var(--diner-red);">ORDER SUCCESSFUL!</h1>
+        <p style="font-family: 'Quicksand'; font-size: 1.2rem;">Check your email for your receipt and pickup details.</p>
+        <button class="success-btn" onclick="location.reload()">Back to Menu</button>
+    </div> -->
+    <div class="container">
+
+
+<header>
+    <h1>Ballz2TheWall</h1>
+    <div class="slogan">It's like pizza, just better</div>
+</header>
+
+<div class="steps">
+    <h2>How to Order</h2>
+    <div class="step">
+         <div class="step-number">1</div>
+      <div class="step-content">
+        <h3>Select Your Pickup Time</h3>
+        <p>Use the time selector tool to pick a convenient slot — we prep fresh!</p>
+      </div>
+        <div class="pickup-grid">
+            <input type="date" id="pickup-date" required>
+            <input type="time" id="pickup-time" required>
+        </div>
+        </div>
+     <div class="step">
+         <div class="step-number">2</div>
+      <div class="step-content">
+        <h3>Choose Your Pepperoni Balls</h3>
+        <p>Pick your favorite style and how many you want. Go big — they're addictive!</p>
+    </div>
+    </div>
+
+        <div class="step">
+      <div class="step-number">3</div>
+      <div class="step-content">
+        <h3>Enter Your Vehicle Info</h3>
+        <textarea name="vehicle-info" id="vehicle-info" placeholder="Type your make & model (e.g., "Tesla Model Y" or "Honda Civic") so we can spot you fast."></textarea>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">4</div>
+      <div class="step-content">
+        <h3>Checkout & Get Confirmed</h3>
+        <p>Review, pay, and you'll get your order number + exact pickup time.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">5</div>
+      <div class="step-content">
+        <h3>Arrive & Enjoy!</h3>
+        <p>Head to our parking lot at the selected time. Stay in your car — we'll bring the hot goodness right to you.</p>
+        <div class="address-highlight">
+          📍 11901 Hobby Horse Ct, Austin, TX
+        </div>
+        <div class="images">
+          <!-- <img src="https://www.touchbistro.com/wp-content/uploads/2021/02/restaurant-curbside-pickup-thumbnail.jpg" alt="Curbside pickup restaurant scene">
+          <img src="https://media.istockphoto.com/id/1704431756/photo/hand-man-in-car-receiving-coffee-in-drive-thru-fast-food-restaurant-staff-serving-takeaway.jpg?s=612x612&w=0&k=20&c=MQS1_aocOSjhxida945MQJluMsZxzII0klqJO5SpQmE=" alt="Staff delivering food to car window"> -->
+        </div>
+      </div>
+    </div>
+</div>
+
+<div class="cards">
+
+     <div class="card">
+        <img class='item' src="./assets/ball-split.jpg" alt="The Classic">
+        <h2>The Classic</h2>
+        <p>Pepperoni w/ Mozzarella</p>
+        <span class="price">$6.50</span>
+<div class='button-wrapper'>
+        <form action="https://www.paypal.com/ncp/payment/RUD3N8UE6RUG8" method="post" target="_blank">
+            <input class="pp-RUD3N8UE6RUG8" type="submit" value="Buy Now" />
+            <img class='pay-options' src=https://www.paypalobjects.com/images/Debit_Credit_APM.svg alt="cards" />
+                Powered by <img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg" alt="paypal" />
+            </di>
+        </form>
+        </div>
+
+    </div>
+
+         <div class="card">
+        <img class='item' src="./assets/ball-split.jpg" alt="The Classic">
+        <h2>The Classic</h2>
+        <p>Pepperoni w/ Mozzarella</p>
+        <span class="price">$6.50</span>
+<div class='button-wrapper'>
+        <form action="https://www.paypal.com/ncp/payment/RUD3N8UE6RUG8" method="post" target="_blank">
+            <input class="pp-RUD3N8UE6RUG8" type="submit" value="Buy Now" />
+            <img class='pay-options' src=https://www.paypalobjects.com/images/Debit_Credit_APM.svg alt="cards" />
+            <section>
+                Powered by <img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg" alt="paypal" />
+            </section>
+        </form>
+        </div>
+
+    </div>
+
+         <div class="card">
+        <img class='item' src="./assets/ball-split.jpg" alt="The Classic">
+        <h2>The Classic</h2>
+        <p>Pepperoni w/ Mozzarella</p>
+        <span class="price">$6.50</span>
+<div class='button-wrapper'>
+        <form action="https://www.paypal.com/ncp/payment/RUD3N8UE6RUG8" method="post" target="_blank">
+            <input class="pp-RUD3N8UE6RUG8" type="submit" value="Buy Now" />
+            <img class='pay-options' src=https://www.paypalobjects.com/images/Debit_Credit_APM.svg alt="cards" />
+            <section>
+                Powered by <img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg" alt="paypal" />
+            </section>
+        </form>
+        </div>
+
+    </div>
+
+    </div>
+</div>
+
+
+
+
+
+<script src="https://www.paypal.com/sdk/js?client-id=test&currency=USD"></script>
+<script src="script.js"></script>
+</body>
+</html>
+
+-->
